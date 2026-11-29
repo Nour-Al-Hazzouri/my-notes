@@ -21,7 +21,7 @@ status: complete
 > [!info] Session Info
 > **Instructor:** Khaled Frayji
 > **Prerequisite:** Basic web development knowledge
-> **Recording / Slides:** Techtalks PDF with commands, prompts, and use cases (sent to attendees)
+> **Recording / Slides:** [[TechTalks-Claude-Code-Field-Guide.pdf]] — Claude Code guide with useful commands, prompts, and tips
 
 A crash course on agentic engineering with Claude Code. The workshop walks through building a full-stack e-commerce store ("Bijou") from scratch using AI agents — covering project setup, design systems, permissions, skills, testing, database migration, parallel subagents, monitoring, and deployment.
 
