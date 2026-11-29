@@ -8,6 +8,14 @@ tags:
 
 # Changelog
 
+## [v3.5] - 2026-11-29
+
+### Added
+
+- [[Claude Code Crash Course]]
+
+---
+
 ## [v3.4] - 2026-11-23
 
 ### Changes
