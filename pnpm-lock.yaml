@@ -73,7 +73,7 @@ importers:
         version: 1.1.2(preact@10.29.0)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/favicon':
         specifier: ^1.0.1
-        version: 1.0.1(sharp@0.35.5(@types/node@26.6.10))(unified@11.0.5)(vfile@6.0.3)
+        version: 1.0.1(sharp@0.35.5(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/folder-page':
         specifier: ^1.1.0
         version: 1.1.0(preact@10.29.0)(unified@11.0.5)(vfile@6.0.3)
@@ -100,7 +100,7 @@ importers:
         version: 2.4.0(mdast-util-to-markdown@2.2.4)(preact@10.29.0)(supports-color@8.1.1)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/og-image':
         specifier: ^1.1.2
-        version: 1.1.2(preact@10.29.0)(sharp@0.35.5(@types/node@26.6.10))(unified@11.0.5)(vfile@6.0.3)
+        version: 1.1.2(preact@10.29.0)(sharp@0.35.5(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/ox-hugo':
         specifier: ^1.0.1
         version: 1.0.1(preact@10.29.0)(unified@11.0.5)(vfile@6.0.3)
@@ -174,7 +174,7 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       isomorphic-git:
-        specifier: ^1.36.3
+        specifier: ^1.44.19
         version: 1.44.19
       js-yaml:
         specifier: ^5.5.0
@@ -220,7 +220,7 @@ importers:
         version: 6.1.7
       sharp:
         specifier: ^0.35.4
-        version: 0.35.5(@types/node@26.6.10)
+        version: 0.35.5(@types/node@26.6.11)
       source-map-support:
         specifier: ^0.5.21
         version: 0.5.21
@@ -265,8 +265,8 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@types/node':
-        specifier: ^26.5.1
-        version: 26.6.10
+        specifier: ^26.6.11
+        version: 26.6.11
       '@types/pretty-time':
         specifier: ^1.1.5
         version: 1.1.5
@@ -1531,8 +1531,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.10':
-    resolution: {integrity: sha512-WJuPHoGB8WNQuTksNF7SOQpnH02PXeDYz4iueWbBT6/hTWnShY5F3T/hoJA3fY9+uYReDZ7pyTKKx83jQa7aGg==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/pretty-time@1.1.5':
     resolution: {integrity: sha512-5yl+BYwmnRWZb783W8YYoHXvPY8q/rp7ctHBVaGBB9RxlzGpHNJ72tGQMK7TrUSnxzl1dbDcBDuBCSbtfnSQGg==}
@@ -3647,11 +3647,11 @@ snapshots:
       - unified
       - vfile
 
-  '@quartz-community/favicon@1.0.1(sharp@0.35.5(@types/node@26.6.10))(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/favicon@1.0.1(sharp@0.35.5(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
       '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
     optionalDependencies:
-      sharp: 0.35.5(@types/node@26.6.10)
+      sharp: 0.35.5(@types/node@26.6.11)
     transitivePeerDependencies:
       - unified
       - vfile
@@ -3735,13 +3735,13 @@ snapshots:
       - unified
       - vfile
 
-  '@quartz-community/og-image@1.1.2(preact@10.29.0)(sharp@0.35.5(@types/node@26.6.10))(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/og-image@1.1.2(preact@10.29.0)(sharp@0.35.5(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
       '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/utils': 1.2.0(preact@10.29.0)(unified@11.0.5)(vfile@6.0.3)
       preact: 10.29.0
     optionalDependencies:
-      sharp: 0.35.5(@types/node@26.6.10)
+      sharp: 0.35.5(@types/node@26.6.11)
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
@@ -3955,7 +3955,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.10':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -3973,7 +3973,7 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 26.6.10
+      '@types/node': 26.6.11
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -5189,7 +5189,7 @@ snapshots:
       safe-buffer: 5.2.1
       to-buffer: 1.2.2
 
-  sharp@0.35.5(@types/node@26.6.10):
+  sharp@0.35.5(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -5220,7 +5220,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.10
+      '@types/node': 26.6.11
 
   shell-quote@1.12.0: {}
 
